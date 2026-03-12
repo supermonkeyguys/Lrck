@@ -1,0 +1,16 @@
+
+> lcrk-monorepo@ build D:\react\Lcrk
+> turbo run build "--filter" "api"
+
+• turbo 2.8.14
+  x Invalid task configuration
+  `->   x "api#dev" is a persistent task, "api#build" cannot depend on it
+         ,-[turbo.json:5:30]
+       4 |     "build": {
+       5 |       "dependsOn": ["^build","dev"],
+         :                              ^^|^^
+         :                                `-- persistent task
+       6 |       "outputs": ["dist/**", ".next/**", "!-next/cache/**"]
+         `----
+
+ ELIFECYCLE  Command failed with exit code 1.

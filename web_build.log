@@ -1,0 +1,12 @@
+
+> @lcrk/web@0.0.0 build D:\react\Lcrk\apps\web
+> panda codegen --silent && tsc -b && vite build
+
+src/hooks/useCollabEditor.ts(205,35): error TS6133: 'slice' is declared but its value is never read.
+src/pages/login/LoginPage.tsx(88,20): error TS2339: Property 'token' does not exist on type 'AxiosResponse<AuthResponse, any, {}>'.
+src/pages/login/LoginPage.tsx(89,19): error TS2339: Property 'user' does not exist on type 'AxiosResponse<AuthResponse, any, {}>'.
+src/pages/login/LoginPage.tsx(91,41): error TS2339: Property 'token' does not exist on type 'AxiosResponse<AuthResponse, any, {}>'.
+src/services/upload.ts(1,10): error TS2614: Module '"@/lib/request"' has no exported member 'request'. Did you mean to use 'import request from "@/lib/request"' instead?
+D:\react\Lcrk\apps\web:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @lcrk/web@0.0.0 build: `panda codegen --silent && tsc -b && vite build`
+Exit status 2
